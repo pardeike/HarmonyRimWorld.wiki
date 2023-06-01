@@ -1,5 +1,3 @@
-# Beta Testing Harmony
-
 ### This wiki is for all beta testers of the new Harmony prerelease.
 
 Hello testers, we need your help!
