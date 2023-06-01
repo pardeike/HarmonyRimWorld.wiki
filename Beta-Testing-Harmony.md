@@ -34,7 +34,7 @@ Download [HarmonyMod](https://github.com/pardeike/HarmonyRimWorld/releases/tag/v
 
 ![RimWorldWin64_XUwDYGwUX6](https://github.com/pardeike/HarmonyRimWorld/assets/853584/e150120a-bf53-4d32-bf21-7577715954aa)
 
-### Feedback reporting
+### Feedback
 
 If you find abnormalities or want to report/discuss problems then there are a couple of ways to do that:
 - File an [Issue in the Harmony repo](https://github.com/pardeike/Harmony/issues)
