@@ -30,6 +30,9 @@ Therefore, the focus should be on exposing Harmony to as many patch scenarios as
 
 Installation is pretty simple: simply replace the old Harmony lib with the new one as a runtime dependency. It should be API compatible. For example, in RimWorld it comes with a new version of the Harmony mod (which bascially does nothing else than to contain the Harmony library). Simply installing it offline and replacing the normal version is good enough.
 
+Download [HarmonyMod](https://github.com/pardeike/HarmonyRimWorld/releases/tag/v1.6.0.0) and install it according to the usual mod structure. For RimWorld, it will show in the upper right corner like this:
+![RimWorldWin64_XUwDYGwUX6](https://github.com/pardeike/HarmonyRimWorld/assets/853584/e150120a-bf53-4d32-bf21-7577715954aa)
+
 ### Feedback reporting
 
 If you find abnormalities or want to report/discuss problems then there are a couple of ways to do that:
