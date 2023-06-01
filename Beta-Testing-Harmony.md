@@ -20,6 +20,8 @@ Why are we testing Harmony? The answer is that since a while ago Harmony has mov
 
 That dependency was now refactored to offer more flexibility in patching, especially newer .NET versions and support for more modern concepts like re-jitting. Lots of technical details that for the purpose of testing don't matter much. The problem that we are facing now is that these changes can break things we don't know yet. In this release, the public API hasn't changed much so its all about making sure everything still works as before - or better.
 
+For more details on the changes, please visit the [Harmony v2.3-prerelease.2](https://github.com/pardeike/Harmony/releases/tag/v2.3-prerelease.2) page.
+
 ### Test focus
 
 While the code base is tested in [Azure](https://dev.azure.com/pardeike/Harmony/_build) on many platforms, there is a clear risk of Harmony not working on some combination of OS (Win, Mac, Linux), .NET version (net35 - net7) and processor architecture (x86, x64, arm, 32bit, 64bit).
