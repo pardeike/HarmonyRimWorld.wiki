@@ -1,6 +1,6 @@
-### This wiki is for all beta testers of the new Harmony prerelease.
+### Hello beta testers
 
-Hello testers, we need your help!
+We need your help!
 
 `Harmony v2.3-prerelease.2` is the first public test release of Harmony. Although each community does their own testing, this page tries to outline the focus of what testing is needed and how to give feedback on it.
 
